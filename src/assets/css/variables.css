@@ -1,0 +1,23 @@
+:root {
+  /* Paleta de Colores Principal */
+  --bg-body: #101a23;
+  --bg-card: #1c2833;
+  --bg-input: #0b1118;
+  --bg-sidebar: #1a252f;
+
+  /* Colores de Marca y Acción */
+  --primary: #48aef1;
+  --primary-hover: #0793f0;
+  --accent: #3498db;
+  --danger: #e74c3c;
+  --danger-hover: rgba(231, 76, 60, 0.1);
+
+  /* Texto */
+  --text-main: #ffffff;
+  --text-muted: #bdc3c7;
+  --text-dim: #afaaaa;
+
+  /* Otros */
+  --shadow-light: 0px 0px 5px #afaaaa54;
+  --hero-image: url("../img/porteria.jpg");
+}

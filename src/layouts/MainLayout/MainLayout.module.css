@@ -1,0 +1,17 @@
+.layoutContainer {
+    display: flex;
+    min-height: 100vh;
+}
+
+.mainLayout {
+    flex: 1;
+    /* Usamos el ancho que definiste para el Sidebar (260px) */
+    margin-left: 260px; 
+    background-color: var(--bg-body);
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+.containerFluid {
+    width: 100%;
+}
