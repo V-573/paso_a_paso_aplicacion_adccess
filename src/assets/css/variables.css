@@ -20,4 +20,7 @@
   /* Otros */
   --shadow-light: 0px 0px 5px #afaaaa54;
   --hero-image: url("../img/porteria.jpg");
+
+  /* ancho del sidebar*/
+  --sidebar-width:260px;
 }

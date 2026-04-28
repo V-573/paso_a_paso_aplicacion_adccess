@@ -15,7 +15,7 @@ const Login = () => {
         e.preventDefault();
         try {
             const respuesta = await clienteAxios.post('/auth/login', credenciales);
-            
+            console.log("traido de backend",respuesta);
             // JWT: Guardamos el token para enviarlo en los Headers después
             localStorage.setItem('token', respuesta.data.token);
             

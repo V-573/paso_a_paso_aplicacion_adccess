@@ -1,0 +1,108 @@
+.container {
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 1.8rem;
+    color: var(--text-main);
+}
+
+.btnPrimary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btnPrimary:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Tabla */
+.tableWrapper {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: var(--shadow-light);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.thead th {
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.row {
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s;
+}
+
+.row:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.cell {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.userName {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.userName:hover {
+    color: var(--primary);
+}
+
+.roleTag {
+    background: #34495e;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    text-transform: capitalize;
+}
+
+.btnDelete {
+    background: none;
+    border: none;
+    color: var(--danger);
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.btnDelete:hover {
+    background: rgba(231, 76, 60, 0.1);
+}

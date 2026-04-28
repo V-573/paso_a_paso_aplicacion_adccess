@@ -1,5 +1,6 @@
 .panel {
-  width: 260px;
+  /* width: 260px; */
+  width: var(--sidebar-width);
   height: 100vh;
   background-color: var(--bg-sidebar);
   color: var(--text-main);

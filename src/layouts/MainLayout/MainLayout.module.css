@@ -6,7 +6,9 @@
 .mainLayout {
     flex: 1;
     /* Usamos el ancho que definiste para el Sidebar (260px) */
-    margin-left: 260px; 
+    /* margin-left: 260px;  */
+   margin-left:var(--sidebar-width);
+   width: calc(100%-var(--sidebar-width));
     background-color: var(--bg-body);
     padding: 2rem;
     min-height: 100vh;

@@ -1,0 +1,325 @@
+.container {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #101a23;
+}
+
+.card {
+    /* background: var(--bg-card);
+     */
+      background-color: #101a23;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: var(--shadow-dark);
+}
+
+.title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: var(--text-main);
+    text-align: center;
+}
+
+/* Selector de Roles */
+.roleSelector {
+    display: flex;
+    /* justify-content: center;
+    gap: 1rem; */
+    margin-bottom: 2.5rem;
+}
+
+
+.roleGroup {
+    display: flex; /* Alinea los hijos (enlaces) en una fila */
+    flex-direction: row;
+    align-items: center;
+    flex:1;
+    justify-content: space-around; /*  Espacio uniforme entre los enlaces */
+
+    /* El color de fondo del contenedor deseado */
+   /* background-color: #617589;  #101a23 */
+   background-color: #223649;
+    
+    border-radius: 999px; 
+    padding: 0.25rem; /* Espacio interior */
+   /* width: fit-content;  Se ajusta al contenido */
+   width: 100%;
+   margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+.roleBtn {
+    display: flex;
+     flex:1;  /*el elemento flexible ocupa todo el espacio! */
+     align-items:center;
+     justify-content: center;
+  text-decoration: none; 
+
+
+   border-color: #101a23;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+    border: 2px solid;
+     border-color: #223649;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-weight: bold;
+   transition: all 0.2s ease-in-out;
+}
+
+.roleBtnActive {
+    /* background-color: 0d141b; */
+    background-color: #101a23;
+    border-color: transparent;
+    color: white;
+}
+
+.roleBtn:not(.roleBtnActive):hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Un sutil brillo blanco al pasar el mouse */
+    color: var(--color-white); /* Texto blanco */
+}
+
+
+
+/* Cuadrícula del Formulario */
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .formGrid { grid-template-columns: 1fr; }
+}
+
+.sectionTitle {
+    grid-column: 1 / -1;
+    border-bottom: 1px solid #34495e;
+    padding-bottom: 0.5rem;
+    margin-top: 1rem;
+    color: var(--primary);
+    font-size: 1.1rem;
+}
+
+/* Inputs */
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input {
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #34495e;
+    background: var(--bg-input);
+    color: white;
+}
+
+/* Foto de Perfil */
+.photoSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #34495e;
+    border-radius: 12px;
+    padding: 1rem;
+    transition: border-color 0.3s;
+}
+
+.photoSection:hover { border-color: var(--primary); }
+
+.previewImg {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+/* Botones de Acción */
+.footer {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btnSubmit {
+    padding: 1rem 2rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.propietarioGrid {
+    grid-column: 1 / -1; /* Ocupa todo el ancho */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.subForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 10px;
+}
+
+.btnSecondary {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.listaResumen {
+    list-style: none;
+    padding: 0;
+}
+
+.listaResumen li {
+    background: rgba(255,255,255,0.05);
+    padding: 8px 15px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.listaResumen span {
+    cursor: pointer;
+    color: #e74c3c;
+}
+
+/* Nuevo diseño para el mini-formulario de familiar */
+.subFormFamiliar {
+    display: grid;
+    grid-template-columns: 1fr auto; /* Inputs a la izquierda, foto a la derecha */
+    gap: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.03);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #34495e;
+}
+
+.inputsMiembro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Sección de carga de foto del familiar */
+.fotoFamiliarInput {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.labelFoto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.labelFoto:hover { color: var(--primary); }
+
+.miniPreview {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #34495e;
+}
+
+.placeholderFotoFamiliar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #34495e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: white;
+}
+
+/* Ajustes para la lista resumen con foto */
+.itemFamiliar {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.infoFamiliarLista {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatarMiniLista {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatarPlaceholderLista {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #7f8c8d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.select {
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #34495e;
+    background: var(--bg-input); /* Asegúrate de que esta variable sea oscura */
+    color: white;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.3s;
+    appearance: none; /* Elimina la flecha por defecto en algunos navegadores */
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='white' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+}
+
+.select:focus {
+    border-color: var(--primary);
+}
+
+.select option {
+    background: #1a1a1a; /* Fondo oscuro para las opciones */
+    color: white;
+}
